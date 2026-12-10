@@ -1,0 +1,15 @@
+# ESPHome build & runtime artifacts
+.esphome/
+**/.esphome/
+*.bin
+*.elf
+
+# Secrets (copy secrets.yaml.example -> secrets.yaml locally)
+secrets.yaml
+**/secrets.yaml
+
+# OS / Editor junk
+.DS_Store
+**/.DS_Store
+.vscode/
+.idea/
